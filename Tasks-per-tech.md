@@ -1,5 +1,3 @@
-¡Claro! A continuación, te presento un desglose de tareas para el desarrollo del juego "Exploradores del Pasaje" separadas por departamento técnico:
-
 **Departamento de Sonido:**
 
 1.  **Crear temas musicales:** Composición y grabación de temas musicales para los diferentes niveles y pantallas del juego.
@@ -43,5 +41,3 @@
 
 1.  **Realizar pruebas del juego:** Realización de pruebas para detectar bugs, errores y oportunidades para mejorar la experiencia del jugador.
 2.  **Depurar problemas técnicos:** Resolución de problemas técnicos detectados durante las pruebas.
-
-Espero que este desglose te sea útil para organizar tus tareas y recursos según departamento técnico. ¡Buena suerte en tu desarrollo!
