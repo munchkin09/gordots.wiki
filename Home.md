@@ -1,19 +1,17 @@
 Aquí dejaremos documentación propia del proyecto. De momento dejo añadido un guión de Guía de diseño para un juego standar de scroll horizontal 2D
 
-¡Hola! Me alegra poder ayudarte a crear un guion detallado para una guía de diseño de videojuegos basada en un juego de plataformas 2D horizontal, similar a Super Mario Bros.
+**Título del Juego:** "Esperando a Gordot"(WIP)
 
-**Título del Juego:** "Exploradores del Pasaje" (o cualquier otro título que te guste)
-
-**Objetivo del Juego:** Ayudar al protagonista, Alex, a explorar el Pasaje y recoger todos los fragmentos de un antiguo mapa que se han dispersado por la zona.
+**Objetivo del Juego:** Ayudar al protagonista, Gordot, a explorar el Pasaje y recoger todos los fragmentos de un antiguo mapa que se han dispersado por la zona.
 
 **Resumen del Argumento:**
 
-En el mundo del Pasaje, un poderoso y misterioso mapa ha sido roto en pedazos y escondido en diferentes partes de la región. Alex, un explorador intrépido, decide recorrer el Pasaje para encontrar los fragmentos dispersos y reencontrarse con su amigo, el leggendario Creador del Mapa.
+En el mundo del Pasaje, un poderoso y misterioso mapa ha sido roto en pedazos y escondido en diferentes partes de la región. Gordot, un explorador intrépido, decide recorrer el Pasaje para encontrar los fragmentos dispersos y reencontrarse con su amigo, el leggendario Creador del Mapa.
 
 **Personajes Principales:**
 
 1. **Gordot**: El protagonista, un aventurero experimentado que busca recomponer el mapa.
-2. **Maestro LLodas**: Un sabio anciano que se ocupa de mantener el orden en el Pasaje y ayuda a Alex en su misión.
+2. **Maestro LLodas**: Un sabio anciano que se ocupa de mantener el orden en el Pasaje y ayuda a Gordot en su misión.
 
 **Niveles del Juego:**
 
@@ -30,10 +28,10 @@ En el mundo del Pasaje, un poderoso y misterioso mapa ha sido roto en pedazos y 
 2. **Diseño de Enemigos:** Diseñar enemigos variados y desafiantes.
 	* Tarea: crear un enemigo que se mueva en patrones predecibles pero siga una trayectoria impredecible.
 	* Punto conflictivo: encontrar la dificultad óptima para que el jugador se sienta desafiado pero no frustrado.
-3. **Diseño de Objetos y Habilidades:** Diseñar objetos y habilidades útiles para ayudar a Alex en su misión.
+3. **Diseño de Objetos y Habilidades:** Diseñar objetos y habilidades útiles para ayudar a Gordot en su misión.
 	* Tarea: crear un objeto que permita al jugador rebotar en enemigos sin dañarse.
 	* Punto conflictivo: encontrar la equilibrio entre la utilidad y la facilidad de uso.
-4. **Diseño de Puntos de Control:** Diseñar puntos de control para guiar a Alex hacia su objetivo.
+4. **Diseño de Puntos de Control:** Diseñar puntos de control para guiar a Gordot hacia su objetivo.
 	* Tarea: crear un punto de control que indique al jugador qué camino debe seguir.
 	* Punto conflictivo: encontrar el equilibrio entre la facilidad y la dificultad de usar los puntos de control.
 
