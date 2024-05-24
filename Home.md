@@ -64,5 +64,3 @@ En el mundo del Pasaje, un poderoso y misterioso mapa ha sido roto en pedazos y 
 1. **Equilibrio entre Dificultad y Divertimento:** Encontrar el equilibrio entre la dificultad y el divertimento en cada nivel.
 2. **Diseño de Niveles:** Diseñar niveles que combinen plataformas, enemigos y obstáculos para mantener al jugador entretenido.
 3. **Creación de Objetos y Habilidades:** Crear objetos y habilidades útiles sin hacer el juego demasiado fácil o difícil.
-
-Espero que este guion sea útil para crear un videojuego emocionante y desafiante. ¡Buena suerte en tu desarrollo!
